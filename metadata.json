@@ -1,0 +1,8 @@
+{
+  "name": "NeonViper.io",
+  "description": "A high-octane Snake.io clone with AI bots, smooth camera movement, and glowing neon aesthetics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
